@@ -1,0 +1,21 @@
+{
+  "name": "city-services-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ddimitrova1527/city-services-automation.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ddimitrova1527/city-services-automation/issues"
+  },
+  "homepage": "https://github.com/ddimitrova1527/city-services-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12"
+  }
+}
